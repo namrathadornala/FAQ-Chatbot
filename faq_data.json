@@ -1,0 +1,18 @@
+[
+    {
+        "question": "What is Python?",
+        "answer": "Python is a popular programming language."
+    },
+    {
+        "question": "What is Streamlit?",
+        "answer": "Streamlit is a Python framework for building web apps."
+    },
+    {
+        "question": "How to install Python?",
+        "answer": "Download Python from python.org and install it."
+    },
+    {
+        "question": "What is NLP?",
+        "answer": "NLP stands for Natural Language Processing."
+    }
+]
